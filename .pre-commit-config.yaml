@@ -1,6 +1,11 @@
 # See https://pre-commit.com for more information
 # See https://pre-commit.com/hooks.html for more hooks
 
+ci:
+  skip:
+    - uv-lock
+    - uv-export
+
 fail_fast: false
 
 exclude: |
